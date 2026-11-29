@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAGMA DUDE151</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+body { background-color: #1a1a1a; color: #1e1e1e; font-family: 'Space Mono', monospace; padding-top: 40px; padding-bottom: 40px; padding-left: 20px; padding-right: 20px; }
+img, iframe { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; color: inherit; cursor: pointer; }
+.wrap { width: 780px; margin-left: auto; margin-right: auto; background-color: #f4f1ea; border: 1px solid #1e1e1e; box-shadow: 8px 8px 0px #000000; }
+.top { background-color: #1e1e1e; color: #d95d39; padding: 10px; text-align: center; font-weight: bold; font-size: 13px; border-bottom: 1px solid #1e1e1e; }
+.box { padding: 30px; }
+.user { background-color: #ffffff; border: 1px solid #1e1e1e; padding: 20px; overflow: hidden; margin-bottom: 35px; }
+.pic { float: left; width: 120px; height: 120px; border: 1px solid #1e1e1e; padding: 4px; margin-right: 25px; }
+.pic img { width: 100%; height: 100%; object-fit: cover; }
+.info { float: left; width: calc(100% - 145px); }
+.info h1 { font-family: 'Syne', sans-serif; font-size: 42px; text-transform: uppercase; margin-bottom: 12px; line-height: 1; }
+.info h1 span { background-color: #d95d39; color: #ffffff; padding-left: 6px; padding-right: 6px; display: inline-block; }
+.info p { border-top: 1px solid #cccccc; padding-top: 10px; font-size: 14px; color: #666666; margin-bottom: 15px; }
+.btn { background-color: #d95d39; color: #ffffff; border: 1px solid #1e1e1e; padding: 8px 16px; font-weight: bold; font-size: 13px; text-transform: uppercase; display: inline-block; }
+.btn:hover { background-color: #1e1e1e; color: #ffffff; }
+.vid { border: 1px solid #1e1e1e; background-color: #1e1e1e; position: relative; padding-bottom: 56.25%; margin-bottom: 20px; }
+.vid iframe { position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; border: 0px; }
+.nav { font-size: 0px; margin-bottom: 35px; }
+.nav a { display: inline-block; width: 25%; text-align: center; font-size: 12px; background-color: #d95d39; color: #ffffff; border: 1px solid #1e1e1e; padding: 12px 0px; font-weight: bold; margin-left: -1px; }
+.nav a:hover { background-color: #1e1e1e; }
+.head { background-color: #d95d39; color: #ffffff; border: 1px solid #1e1e1e; padding: 10px 15px; font-family: 'Syne', sans-serif; font-size: 18px; text-transform: uppercase; }
+.list { list-style: none; background-color: #ffffff; border: 1px solid #1e1e1e; border-top: 0px; max-height: 250px; overflow-y: auto; }
+.item { display: block; width: 100%; text-align: left; background-color: transparent; border: 0px; border-bottom: 1px solid #cccccc; padding: 12px 15px; overflow: hidden; color: #888888; }
+.item:hover { color: #1e1e1e; }
+.item strong { float: left; font-size: 14px; text-transform: uppercase; }
+.item em { float: right; font-style: normal; font-size: 12px; }
+.bg { display: none; position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; background-color: rgba(0,0,0,0.85); z-index: 100; }
+.modal { display: none; position: fixed; top: 10%; left: 50%; margin-left: -275px; width: 550px; max-height: 80%; overflow-y: auto; background-color: #ffffff; border: 2px solid #1e1e1e; padding: 25px; z-index: 101; }
+.close { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; background-color: #d95d39; color: #ffffff; border: 1px solid #1e1e1e; font-size: 18px; font-weight: bold; text-align: center; line-height: 26px; }
+.close:hover { background-color: #1e1e1e; color: #d95d39; }
+.m-title { font-family: 'Syne', sans-serif; font-size: 26px; text-transform: uppercase; margin-bottom: 15px; }
+.m-text { font-size: 14px; padding-top: 15px; border-top: 1px solid #cccccc; line-height: 1.5; }
+.m-text a { color: #d95d39; font-weight: bold; text-decoration: underline; }
+.m-img { width: 100%; height: 200px; object-fit: cover; border: 1px solid #1e1e1e; margin-bottom: 15px; }
+@media (max-width: 800px) {
+.wrap { width: 100%; }
+.pic { float: none; margin-left: auto; margin-right: auto; margin-bottom: 15px; }
+.info { float: none; width: 100%; text-align: center; }
+.info h1 { font-size: 32px; }
+.nav a { width: 50%; }
+.item strong, .item em { float: none; display: block; }
+.modal { width: 90%; left: 5%; margin-left: 0px; top: 5%; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">If you see what you like get in touch or donate, i really appreciate your visit.</div>
+<div class="box">
+<div class="user">
+<div class="pic"><img src="https://file.garden/aJSd5ExjjB1KFGYh/MagmaPFP" alt=""></div>
+<div class="info">
+<h1><span>MAGMA</span><br>DUDE151</h1>
+<p>I am a regular person, living a normal life.</p>
+<a href="mailto:hello@magma.com" class="btn">Email Me</a>
+</div>
+</div>
+<div class="vid"><iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="Video" allowfullscreen></iframe></div>
+<div class="nav">
+<a href="https://youtube.com/@MagmaDude151" target="_blank">Youtube</a>
+<a href="https://deviantart.com/magmadude151" target="_blank">DeviantArt</a>
+<a href="https://magmadude151.itch.io" target="_blank">Itch.io</a>
+<a href="" target="_blank">Donate</a>
+</div>
+<div class="head">Work</div>
+<ul class="list" id="list"></ul>
+</div>
+</div>
+<div class="bg" id="bg" onclick="closeBox()"></div>
+<div class="modal" id="modal">
+<button class="close" onclick="closeBox()">×</button>
+<div id="m-media"></div>
+<h2 class="m-title" id="m-title"></h2>
+<p class="m-text" id="m-text"></p>
+</div>
+<script>
+var d = [
+{n:"Lava Runner", r:"Solo Dev", t:"image", f:"lava-runner/cover.png", d:"A fast-paced platformer where the floor is literally lava. Built over one weekend for a game jam, then expanded into a full release with 12 levels and a speedrun mode.", l1:"https://magma.itch.io/lava-runner", l2:"https://github.com/magmadude151/lava-runner"},
+{n:"Cinder", r:"Composer", t:"audio", f:"cinder/theme.mp3", d:"Original soundtrack for the Cinder demo — seven tracks blending lo-fi synths with industrial percussion.", l1:"https://magma.bandcamp.com/cinder"},
+{n:"Ember Engine", r:"Engineer", t:"youtube", f:"aqz-KE-bpKQ", d:"A technical deep-dive into the particle simulation behind Ember Engine — 200k particles at 60fps on integrated graphics.", l1:"https://github.com/magmadude151/ember-engine"}
+];
+
+var html = "";
+for(var i=0; i<d.length; i++) {
+html += "<li><button class='item' onclick='pop(" + i + ")'><strong>" + d[i].n + "</strong><em>" + d[i].r + "</em></button></li>";
+}
+document.getElementById("list").innerHTML = html;
+
+function getUrl(x) {
+if(x.indexOf("http") == 0 || x.indexOf("/") == 0) return x;
+return "Projects/" + x;
+}
+
+function pop(i) {
+var obj = d[i];
+var box = document.getElementById("m-media");
+box.innerHTML = "";
+
+if(obj.t == "image") {
+box.innerHTML = "<img class='m-img' src='" + getUrl(obj.f) + "'>";
+} else if(obj.t == "audio") {
+box.innerHTML = "<audio controls src='" + getUrl(obj.f) + "' style='width: 100%; margin-bottom: 20px;'></audio>";
+} else if(obj.t == "youtube") {
+box.innerHTML = "<div style='position: relative; padding-bottom: 56.25%; margin-bottom: 20px; background-color: #000;'><iframe src='https://www.youtube.com/embed/" + obj.f + "' style='position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; border: 0px;' allowfullscreen></iframe></div>";
+}
+
+document.getElementById("m-title").innerHTML = obj.n;
+
+var txt = obj.d + "<br><br>";
+if(obj.l1) {
+var lbl = obj.l1.indexOf("play") > -1 ? "Play here" : "View here";
+txt += "<a href='" + obj.l1 + "' target='_blank'>" + lbl + "</a> &nbsp; ";
+}
+if(obj.l2) {
+txt += "<a href='" + obj.l2 + "' target='_blank'>View source</a>";
+}
+document.getElementById("m-text").innerHTML = txt;
+
+document.getElementById("bg").style.display = "block";
+document.getElementById("modal").style.display = "block";
+}
+
+function closeBox() {
+document.getElementById("bg").style.display = "none";
+document.getElementById("modal").style.display = "none";
+var a = document.querySelector("#m-media audio");
+if(a) a.pause();
+}
+</script>
+</body>
+</html>
